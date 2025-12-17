@@ -1,0 +1,14 @@
+.draggable-wrapper>div {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    position: absolute;
+    user-select: none;
+}
+
+.draggable-wrapper {
+    position: relative;
+    border: 1px solid black;
+    overflow: auto;
+    min-height: 100vh;
+}
